@@ -6,6 +6,8 @@
 
 <h3><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2709.svg" width="24" align="top" alt="">&nbsp;&nbsp;<a href="mailto:gregoryfang89@gmail.com">gregoryfang89@gmail.com</a><br><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f1f8-1f1ec.svg" width="24" align="top" alt="">&nbsp;&nbsp;Based in Singapore</h3>
 
+<h3>🖥️&nbsp;&nbsp;<a href="https://fang89.github.io/">See all my projects on a retro XP desktop</a></h3>
+
 </div>
 
 <br><br>
